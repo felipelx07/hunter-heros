@@ -5,6 +5,10 @@ Arena de sobrevivência em terceira pessoa para navegador: 24 tributos controlad
 patrocínio. A simulação roda em JS puro (determinística, testável no Node) e a apresentação
 em three.js.
 
+**Sobre o jogo:** [`docs/o-jogo.md`](docs/o-jogo.md) — premissa, inspirações, como se joga, as
+seis classes, combate, fauna, suprimentos, alianças, patrocínio, mapa, cúpula e direção de arte.
+É o documento do jogo em si, sem detalhes técnicos.
+
 ## Rodar
 
 ```bash
@@ -41,6 +45,7 @@ src/audio/     mixer sintetizado (WebAudio)
 tests/         vitest: core, render, ui
 tools/         sim-bench, perf, build-assets, pipeline Blender
 public/assets/ assets publicados do jogo (GLB, texturas, ícones, fontes)
+docs/          o jogo em si: premissa, mecânica, classes, mapa e direção de arte
 ```
 
 `src/core/params.js` concentra todos os números de gameplay; nenhum sistema inventa valor
