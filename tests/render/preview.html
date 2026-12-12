@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>HH v2 — preview do mundo (03-world)</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #0a0a0b; overflow: hidden; }
+    #viewport { width: 100vw; height: 100vh; display: block; }
+    #stats {
+      position: fixed; left: 12px; top: 12px; padding: 10px 12px;
+      font: 12px/1.45 ui-monospace, monospace; color: #e8ddc8;
+      background: rgba(12, 10, 8, 0.72); border: 1px solid #6b4a2a;
+      border-radius: 4px; white-space: pre; pointer-events: none;
+    }
+    #boot {
+      position: fixed; inset: 0; display: grid; place-content: center;
+      font: 14px ui-monospace, monospace; color: #d9b25f; background: #0a0a0b;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="viewport"></canvas>
+  <div id="stats">carregando…</div>
+  <div id="boot">carregando assets…</div>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

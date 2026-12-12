@@ -1,0 +1,28 @@
+{
+  "name": "hunter-heros-v2",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "bench": "node tools/sim-bench.mjs",
+    "perf": "node tools/perf.mjs",
+    "assets": "node tools/build-assets.mjs",
+    "check": "npm run test && npm run bench -- --seeds 3"
+  },
+  "dependencies": {
+    "lil-gui": "^0.20.0",
+    "stats.js": "^0.17.0",
+    "three": "^0.187.0",
+    "three-mesh-bvh": "^0.10.1"
+  },
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "vite": "^7.1.0",
+    "vitest": "^3.2.0"
+  }
+}

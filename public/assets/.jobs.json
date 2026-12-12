@@ -1,0 +1,260 @@
+[
+  {
+    "group": "champions",
+    "name": "vanguarda",
+    "source": "assets/characters/motion/char_vanguarda_motion.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "champions",
+    "name": "cacadora",
+    "source": "assets/characters/motion/char_cacadora_motion.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "champions",
+    "name": "batedor",
+    "source": "assets/characters/motion/char_batedor_motion.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "champions",
+    "name": "arcanista",
+    "source": "assets/characters/motion/char_arcanista_motion.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "champions",
+    "name": "lanceiro",
+    "source": "assets/characters/source-20k/char_lanceiro_base_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "champions",
+    "name": "assassino",
+    "source": "assets/characters/source-20k/char_assassino_base_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "fauna",
+    "name": "wolf",
+    "source": "assets/fauna/in-game/fauna_wolf.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "fauna",
+    "name": "lizard",
+    "source": "assets/fauna/in-game/fauna_lizard.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "fauna",
+    "name": "tiger",
+    "source": "assets/fauna/in-game/fauna_tiger.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "fauna",
+    "name": "bear",
+    "source": "assets/fauna/in-game/fauna_bear.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "fauna",
+    "name": "dragon",
+    "source": "assets/fauna/in-game/fauna_dragon.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "fauna",
+    "name": "plant",
+    "source": "assets/fauna/in-game/fauna_planta_venenosa.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "bioma_rocha_espeto",
+    "source": "assets/props/optimized-20k/bioma_rocha_espeto_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "bioma_rocha_grande",
+    "source": "assets/props/optimized-20k/bioma_rocha_grande_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "bioma_rocha_laje",
+    "source": "assets/props/optimized-20k/bioma_rocha_laje_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "bioma_ruina_carro",
+    "source": "assets/props/optimized-20k/bioma_ruina_carro_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "bioma_ruina_laje",
+    "source": "assets/props/optimized-20k/bioma_ruina_laje_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "bioma_ruina_muro",
+    "source": "assets/props/optimized-20k/bioma_ruina_muro_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "bioma_tronco_betula",
+    "source": "assets/props/optimized-20k/bioma_tronco_betula_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "bioma_tronco_caido",
+    "source": "assets/props/optimized-20k/bioma_tronco_caido_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "bioma_tronco_carvalho",
+    "source": "assets/props/optimized-20k/bioma_tronco_carvalho_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "estrutura_torre_vigia",
+    "source": "assets/props/optimized-20k/estrutura_torre_vigia_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "item_pod_suprimento",
+    "source": "assets/props/optimized-20k/item_pod_suprimento_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "objetivo_cornucopia",
+    "source": "assets/props/optimized-20k/objetivo_cornucopia_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "prop_drone_batedor_v2",
+    "source": "assets/props/optimized-20k/prop_drone_batedor_v2_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "props",
+    "name": "prop_fogueira_v1",
+    "source": "assets/props/optimized-20k/prop_fogueira_v1_lod0.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "bioma_tronco_carvalho_lod0_copa",
+    "source": "assets/vegetation/bioma_tronco_carvalho_lod0_copa.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arbusto_41",
+    "source": "assets/vegetation/generated/arbusto_41.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arbusto_42",
+    "source": "assets/vegetation/generated/arbusto_42.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arbusto_43",
+    "source": "assets/vegetation/generated/arbusto_43.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arvore_betula_21",
+    "source": "assets/vegetation/generated/arvore_betula_21.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arvore_betula_22",
+    "source": "assets/vegetation/generated/arvore_betula_22.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arvore_betula_23",
+    "source": "assets/vegetation/generated/arvore_betula_23.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arvore_carvalho_11",
+    "source": "assets/vegetation/generated/arvore_carvalho_11.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arvore_carvalho_12",
+    "source": "assets/vegetation/generated/arvore_carvalho_12.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arvore_carvalho_13",
+    "source": "assets/vegetation/generated/arvore_carvalho_13.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arvore_seca_31",
+    "source": "assets/vegetation/generated/arvore_seca_31.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "arvore_seca_32",
+    "source": "assets/vegetation/generated/arvore_seca_32.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "rocha_51",
+    "source": "assets/vegetation/generated/rocha_51.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "rocha_52",
+    "source": "assets/vegetation/generated/rocha_52.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "rocha_53",
+    "source": "assets/vegetation/generated/rocha_53.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "tronco_caido_61",
+    "source": "assets/vegetation/generated/tronco_caido_61.glb",
+    "textureLimit": 1024
+  },
+  {
+    "group": "vegetation",
+    "name": "tronco_caido_62",
+    "source": "assets/vegetation/generated/tronco_caido_62.glb",
+    "textureLimit": 1024
+  }
+]

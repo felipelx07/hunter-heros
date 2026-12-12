@@ -1,0 +1,1520 @@
+{
+  "note": "Gerado por tools/build-assets.mjs",
+  "dracoDecoderPath": "/assets/draco/",
+  "champions": {
+    "vanguarda": {
+      "file": "/assets/champions/vanguarda.glb",
+      "bytes": 5504540,
+      "kb": 5376,
+      "tris": 100000,
+      "materials": 1,
+      "bones": 65,
+      "clips": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Run",
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "none",
+      "source": "/assets/characters/motion/char_vanguarda_motion.glb",
+      "rigged": true,
+      "lods": {
+        "hero": {
+          "file": "/assets/champions/vanguarda.glb",
+          "bytes": 5504540,
+          "kb": 5376,
+          "tris": 100000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 1024,
+              "height": 1024
+            }
+          ],
+          "compression": "none"
+        },
+        "mid": {
+          "file": "/assets/champions/vanguarda_mid.glb",
+          "bytes": 1720932,
+          "kb": 1681,
+          "tris": 24000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        },
+        "far": {
+          "file": "/assets/champions/vanguarda_far.glb",
+          "bytes": 556544,
+          "kb": 544,
+          "tris": 5000,
+          "materials": 1,
+          "bones": 11,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        }
+      }
+    },
+    "cacadora": {
+      "file": "/assets/champions/cacadora.glb",
+      "bytes": 5425092,
+      "kb": 5298,
+      "tris": 100000,
+      "materials": 1,
+      "bones": 65,
+      "clips": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Run",
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "none",
+      "source": "/assets/characters/motion/char_cacadora_motion.glb",
+      "rigged": true,
+      "lods": {
+        "hero": {
+          "file": "/assets/champions/cacadora.glb",
+          "bytes": 5425092,
+          "kb": 5298,
+          "tris": 100000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 1024,
+              "height": 1024
+            }
+          ],
+          "compression": "none"
+        },
+        "mid": {
+          "file": "/assets/champions/cacadora_mid.glb",
+          "bytes": 1682268,
+          "kb": 1643,
+          "tris": 24000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        },
+        "far": {
+          "file": "/assets/champions/cacadora_far.glb",
+          "bytes": 531856,
+          "kb": 519,
+          "tris": 5000,
+          "materials": 1,
+          "bones": 11,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        }
+      }
+    },
+    "batedor": {
+      "file": "/assets/champions/batedor.glb",
+      "bytes": 5415052,
+      "kb": 5288,
+      "tris": 100000,
+      "materials": 1,
+      "bones": 65,
+      "clips": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Run",
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "none",
+      "source": "/assets/characters/motion/char_batedor_motion.glb",
+      "rigged": true,
+      "lods": {
+        "hero": {
+          "file": "/assets/champions/batedor.glb",
+          "bytes": 5415052,
+          "kb": 5288,
+          "tris": 100000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 1024,
+              "height": 1024
+            }
+          ],
+          "compression": "none"
+        },
+        "mid": {
+          "file": "/assets/champions/batedor_mid.glb",
+          "bytes": 1663160,
+          "kb": 1624,
+          "tris": 24000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        },
+        "far": {
+          "file": "/assets/champions/batedor_far.glb",
+          "bytes": 535864,
+          "kb": 523,
+          "tris": 5000,
+          "materials": 1,
+          "bones": 11,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        }
+      }
+    },
+    "arcanista": {
+      "file": "/assets/champions/arcanista.glb",
+      "bytes": 5719020,
+      "kb": 5585,
+      "tris": 100000,
+      "materials": 1,
+      "bones": 65,
+      "clips": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Run",
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "none",
+      "source": "/assets/characters/motion/char_arcanista_motion.glb",
+      "rigged": true,
+      "lods": {
+        "hero": {
+          "file": "/assets/champions/arcanista.glb",
+          "bytes": 5719020,
+          "kb": 5585,
+          "tris": 100000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 1024,
+              "height": 1024
+            }
+          ],
+          "compression": "none"
+        },
+        "mid": {
+          "file": "/assets/champions/arcanista_mid.glb",
+          "bytes": 1802472,
+          "kb": 1760,
+          "tris": 24000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        },
+        "far": {
+          "file": "/assets/champions/arcanista_far.glb",
+          "bytes": 595908,
+          "kb": 582,
+          "tris": 5000,
+          "materials": 1,
+          "bones": 11,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        }
+      }
+    },
+    "lanceiro": {
+      "file": "/assets/champions/lanceiro.glb",
+      "bytes": 5409044,
+      "kb": 5282,
+      "tris": 100000,
+      "materials": 1,
+      "bones": 65,
+      "clips": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Run",
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "none",
+      "source": "/assets/characters/source-20k/char_lanceiro_base_lod0.glb",
+      "rigged": true,
+      "lods": {
+        "hero": {
+          "file": "/assets/champions/lanceiro.glb",
+          "bytes": 5409044,
+          "kb": 5282,
+          "tris": 100000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 1024,
+              "height": 1024
+            }
+          ],
+          "compression": "none"
+        },
+        "mid": {
+          "file": "/assets/champions/lanceiro_mid.glb",
+          "bytes": 1664904,
+          "kb": 1626,
+          "tris": 24000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        },
+        "far": {
+          "file": "/assets/champions/lanceiro_far.glb",
+          "bytes": 531856,
+          "kb": 519,
+          "tris": 5000,
+          "materials": 1,
+          "bones": 11,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        }
+      }
+    },
+    "assassino": {
+      "file": "/assets/champions/assassino.glb",
+      "bytes": 5418008,
+      "kb": 5291,
+      "tris": 100000,
+      "materials": 1,
+      "bones": 65,
+      "clips": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Run",
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "none",
+      "source": "/assets/characters/source-20k/char_assassino_base_lod0.glb",
+      "rigged": true,
+      "lods": {
+        "hero": {
+          "file": "/assets/champions/assassino.glb",
+          "bytes": 5418008,
+          "kb": 5291,
+          "tris": 100000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 1024,
+              "height": 1024
+            }
+          ],
+          "compression": "none"
+        },
+        "mid": {
+          "file": "/assets/champions/assassino_mid.glb",
+          "bytes": 1666356,
+          "kb": 1627,
+          "tris": 24000,
+          "materials": 1,
+          "bones": 65,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        },
+        "far": {
+          "file": "/assets/champions/assassino_far.glb",
+          "bytes": 547056,
+          "kb": 534,
+          "tris": 5000,
+          "materials": 1,
+          "bones": 11,
+          "clips": [
+            "Attack",
+            "Death",
+            "Hit",
+            "Idle",
+            "Run",
+            "Walk"
+          ],
+          "textures": [
+            {
+              "width": 512,
+              "height": 512
+            }
+          ],
+          "compression": "none"
+        }
+      }
+    }
+  },
+  "fauna": {
+    "wolf": {
+      "file": "/assets/fauna/wolf.glb",
+      "source": "/assets/fauna/in-game/fauna_wolf.glb",
+      "textureLimit": 1024,
+      "bytes": 1251188,
+      "kb": 1222,
+      "tris": 19406,
+      "materials": 1,
+      "bones": 52,
+      "clips": [
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "compression": "none",
+      "before": {
+        "bytes": 484880,
+        "kb": 474,
+        "tris": 19406,
+        "materials": 1,
+        "bones": 52,
+        "clips": [
+          "preset:quadruped:walk"
+        ]
+      }
+    },
+    "lizard": {
+      "file": "/assets/fauna/lizard.glb",
+      "source": "/assets/fauna/in-game/fauna_lizard.glb",
+      "textureLimit": 1024,
+      "bytes": 1048584,
+      "kb": 1024,
+      "tris": 19736,
+      "materials": 1,
+      "bones": 81,
+      "clips": [
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "compression": "none",
+      "before": {
+        "bytes": 412616,
+        "kb": 403,
+        "tris": 19736,
+        "materials": 1,
+        "bones": 81,
+        "clips": [
+          "preset:quadruped:walk"
+        ]
+      }
+    },
+    "tiger": {
+      "file": "/assets/fauna/tiger.glb",
+      "source": "/assets/fauna/in-game/fauna_tiger.glb",
+      "textureLimit": 1024,
+      "bytes": 1144348,
+      "kb": 1118,
+      "tris": 19182,
+      "materials": 1,
+      "bones": 43,
+      "clips": [
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "compression": "none",
+      "before": {
+        "bytes": 465384,
+        "kb": 454,
+        "tris": 19182,
+        "materials": 1,
+        "bones": 43,
+        "clips": [
+          "preset:quadruped:walk"
+        ]
+      }
+    },
+    "bear": {
+      "file": "/assets/fauna/bear.glb",
+      "source": "/assets/fauna/in-game/fauna_bear.glb",
+      "textureLimit": 1024,
+      "bytes": 1331276,
+      "kb": 1300,
+      "tris": 19706,
+      "materials": 1,
+      "bones": 45,
+      "clips": [
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "compression": "none",
+      "before": {
+        "bytes": 500976,
+        "kb": 489,
+        "tris": 19706,
+        "materials": 1,
+        "bones": 45,
+        "clips": [
+          "preset:quadruped:walk"
+        ]
+      }
+    },
+    "dragon": {
+      "file": "/assets/fauna/dragon.glb",
+      "source": "/assets/fauna/in-game/fauna_dragon.glb",
+      "textureLimit": 1024,
+      "bytes": 1190664,
+      "kb": 1163,
+      "tris": 19744,
+      "materials": 1,
+      "bones": 82,
+      "clips": [
+        "Walk"
+      ],
+      "textures": [
+        {
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "compression": "none",
+      "before": {
+        "bytes": 451972,
+        "kb": 441,
+        "tris": 19744,
+        "materials": 1,
+        "bones": 82,
+        "clips": [
+          "preset:quadruped:walk"
+        ]
+      }
+    }
+  },
+  "plant": {
+    "file": "/assets/fauna/plant.glb",
+    "source": "/assets/fauna/in-game/fauna_planta_venenosa.glb",
+    "textureLimit": 1024,
+    "bytes": 11424,
+    "kb": 11,
+    "tris": 2304,
+    "materials": 2,
+    "bones": 0,
+    "clips": [],
+    "textures": [],
+    "compression": "draco",
+    "before": {
+      "bytes": 177860,
+      "kb": 174,
+      "tris": 2304,
+      "materials": 11,
+      "bones": 0,
+      "clips": []
+    }
+  },
+  "props": [
+    {
+      "name": "bioma_rocha_espeto",
+      "file": "/assets/props/bioma_rocha_espeto.glb",
+      "source": "/assets/props/optimized-20k/bioma_rocha_espeto_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1322676,
+      "kb": 1292,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2118492,
+        "kb": 2069,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "bioma_rocha_grande",
+      "file": "/assets/props/bioma_rocha_grande.glb",
+      "source": "/assets/props/optimized-20k/bioma_rocha_grande_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1193020,
+      "kb": 1165,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 1832852,
+        "kb": 1790,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "bioma_rocha_laje",
+      "file": "/assets/props/bioma_rocha_laje.glb",
+      "source": "/assets/props/optimized-20k/bioma_rocha_laje_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1268356,
+      "kb": 1239,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2062240,
+        "kb": 2014,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "bioma_ruina_carro",
+      "file": "/assets/props/bioma_ruina_carro.glb",
+      "source": "/assets/props/optimized-20k/bioma_ruina_carro_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1388680,
+      "kb": 1356,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2123912,
+        "kb": 2074,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "bioma_ruina_laje",
+      "file": "/assets/props/bioma_ruina_laje.glb",
+      "source": "/assets/props/optimized-20k/bioma_ruina_laje_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1162068,
+      "kb": 1135,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 1827800,
+        "kb": 1785,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "bioma_ruina_muro",
+      "file": "/assets/props/bioma_ruina_muro.glb",
+      "source": "/assets/props/optimized-20k/bioma_ruina_muro_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1218468,
+      "kb": 1190,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 1863768,
+        "kb": 1820,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "bioma_tronco_betula",
+      "file": "/assets/props/bioma_tronco_betula.glb",
+      "source": "/assets/props/optimized-20k/bioma_tronco_betula_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1372896,
+      "kb": 1341,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2026544,
+        "kb": 1979,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "bioma_tronco_caido",
+      "file": "/assets/props/bioma_tronco_caido.glb",
+      "source": "/assets/props/optimized-20k/bioma_tronco_caido_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1495560,
+      "kb": 1461,
+      "tris": 19999,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2177696,
+        "kb": 2127,
+        "tris": 19999,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "bioma_tronco_carvalho",
+      "file": "/assets/props/bioma_tronco_carvalho.glb",
+      "source": "/assets/props/optimized-20k/bioma_tronco_carvalho_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1490228,
+      "kb": 1455,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2099720,
+        "kb": 2051,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "estrutura_torre_vigia",
+      "file": "/assets/props/estrutura_torre_vigia.glb",
+      "source": "/assets/props/optimized-20k/estrutura_torre_vigia_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1634336,
+      "kb": 1596,
+      "tris": 19996,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2466992,
+        "kb": 2409,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "item_pod_suprimento",
+      "file": "/assets/props/item_pod_suprimento.glb",
+      "source": "/assets/props/optimized-20k/item_pod_suprimento_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1450320,
+      "kb": 1416,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2136156,
+        "kb": 2086,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "objetivo_cornucopia",
+      "file": "/assets/props/objetivo_cornucopia.glb",
+      "source": "/assets/props/optimized-20k/objetivo_cornucopia_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1903628,
+      "kb": 1859,
+      "tris": 19978,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2772424,
+        "kb": 2707,
+        "tris": 20000,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "prop_drone_batedor_v2",
+      "file": "/assets/props/prop_drone_batedor_v2.glb",
+      "source": "/assets/props/optimized-20k/prop_drone_batedor_v2_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1346132,
+      "kb": 1315,
+      "tris": 19987,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 1879188,
+        "kb": 1835,
+        "tris": 19998,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "prop_fogueira_v1",
+      "file": "/assets/props/prop_fogueira_v1.glb",
+      "source": "/assets/props/optimized-20k/prop_fogueira_v1_lod0.glb",
+      "textureLimit": 1024,
+      "bytes": 1350836,
+      "kb": 1319,
+      "tris": 19992,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 1875744,
+        "kb": 1832,
+        "tris": 19997,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    }
+  ],
+  "vegetation": [
+    {
+      "name": "bioma_tronco_carvalho_lod0_copa",
+      "file": "/assets/vegetation/bioma_tronco_carvalho_lod0_copa.glb",
+      "source": "/assets/vegetation/bioma_tronco_carvalho_lod0_copa.glb",
+      "textureLimit": 1024,
+      "bytes": 1864264,
+      "kb": 1821,
+      "tris": 20000,
+      "materials": 3,
+      "bones": 0,
+      "clips": [],
+      "textures": [
+        {
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "compression": "draco",
+      "before": {
+        "bytes": 2502372,
+        "kb": 2444,
+        "tris": 20620,
+        "materials": 3,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arbusto_41",
+      "file": "/assets/vegetation/arbusto_41.glb",
+      "source": "/assets/vegetation/generated/arbusto_41.glb",
+      "textureLimit": 1024,
+      "bytes": 63276,
+      "kb": 62,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1099540,
+        "kb": 1074,
+        "tris": 53760,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arbusto_42",
+      "file": "/assets/vegetation/arbusto_42.glb",
+      "source": "/assets/vegetation/generated/arbusto_42.glb",
+      "textureLimit": 1024,
+      "bytes": 63808,
+      "kb": 62,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1257340,
+        "kb": 1228,
+        "tris": 61440,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arbusto_43",
+      "file": "/assets/vegetation/arbusto_43.glb",
+      "source": "/assets/vegetation/generated/arbusto_43.glb",
+      "textureLimit": 1024,
+      "bytes": 62240,
+      "kb": 61,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 941476,
+        "kb": 919,
+        "tris": 46080,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arvore_betula_21",
+      "file": "/assets/vegetation/arvore_betula_21.glb",
+      "source": "/assets/vegetation/generated/arvore_betula_21.glb",
+      "textureLimit": 1024,
+      "bytes": 60280,
+      "kb": 59,
+      "tris": 20000,
+      "materials": 2,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1121900,
+        "kb": 1096,
+        "tris": 56160,
+        "materials": 2,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arvore_betula_22",
+      "file": "/assets/vegetation/arvore_betula_22.glb",
+      "source": "/assets/vegetation/generated/arvore_betula_22.glb",
+      "textureLimit": 1024,
+      "bytes": 61104,
+      "kb": 60,
+      "tris": 20000,
+      "materials": 2,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1123776,
+        "kb": 1097,
+        "tris": 56160,
+        "materials": 2,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arvore_betula_23",
+      "file": "/assets/vegetation/arvore_betula_23.glb",
+      "source": "/assets/vegetation/generated/arvore_betula_23.glb",
+      "textureLimit": 1024,
+      "bytes": 62280,
+      "kb": 61,
+      "tris": 20000,
+      "materials": 2,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1119928,
+        "kb": 1094,
+        "tris": 56160,
+        "materials": 2,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arvore_carvalho_11",
+      "file": "/assets/vegetation/arvore_carvalho_11.glb",
+      "source": "/assets/vegetation/generated/arvore_carvalho_11.glb",
+      "textureLimit": 1024,
+      "bytes": 63088,
+      "kb": 62,
+      "tris": 19998,
+      "materials": 2,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1506180,
+        "kb": 1471,
+        "tris": 75136,
+        "materials": 2,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arvore_carvalho_12",
+      "file": "/assets/vegetation/arvore_carvalho_12.glb",
+      "source": "/assets/vegetation/generated/arvore_carvalho_12.glb",
+      "textureLimit": 1024,
+      "bytes": 63380,
+      "kb": 62,
+      "tris": 19998,
+      "materials": 2,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1506204,
+        "kb": 1471,
+        "tris": 75136,
+        "materials": 2,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arvore_carvalho_13",
+      "file": "/assets/vegetation/arvore_carvalho_13.glb",
+      "source": "/assets/vegetation/generated/arvore_carvalho_13.glb",
+      "textureLimit": 1024,
+      "bytes": 63100,
+      "kb": 62,
+      "tris": 19998,
+      "materials": 2,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1505728,
+        "kb": 1470,
+        "tris": 75136,
+        "materials": 2,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arvore_seca_31",
+      "file": "/assets/vegetation/arvore_seca_31.glb",
+      "source": "/assets/vegetation/generated/arvore_seca_31.glb",
+      "textureLimit": 1024,
+      "bytes": 39816,
+      "kb": 39,
+      "tris": 20096,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 396108,
+        "kb": 387,
+        "tris": 20096,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "arvore_seca_32",
+      "file": "/assets/vegetation/arvore_seca_32.glb",
+      "source": "/assets/vegetation/generated/arvore_seca_32.glb",
+      "textureLimit": 1024,
+      "bytes": 39108,
+      "kb": 38,
+      "tris": 20096,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 396108,
+        "kb": 387,
+        "tris": 20096,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "rocha_51",
+      "file": "/assets/vegetation/rocha_51.glb",
+      "source": "/assets/vegetation/generated/rocha_51.glb",
+      "textureLimit": 1024,
+      "bytes": 62240,
+      "kb": 61,
+      "tris": 19999,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 630676,
+        "kb": 616,
+        "tris": 30720,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "rocha_52",
+      "file": "/assets/vegetation/rocha_52.glb",
+      "source": "/assets/vegetation/generated/rocha_52.glb",
+      "textureLimit": 1024,
+      "bytes": 62132,
+      "kb": 61,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 630028,
+        "kb": 615,
+        "tris": 30720,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "rocha_53",
+      "file": "/assets/vegetation/rocha_53.glb",
+      "source": "/assets/vegetation/generated/rocha_53.glb",
+      "textureLimit": 1024,
+      "bytes": 62612,
+      "kb": 61,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 635044,
+        "kb": 620,
+        "tris": 30720,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "tronco_caido_61",
+      "file": "/assets/vegetation/tronco_caido_61.glb",
+      "source": "/assets/vegetation/generated/tronco_caido_61.glb",
+      "textureLimit": 1024,
+      "bytes": 50676,
+      "kb": 49,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1279816,
+        "kb": 1250,
+        "tris": 68032,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    },
+    {
+      "name": "tronco_caido_62",
+      "file": "/assets/vegetation/tronco_caido_62.glb",
+      "source": "/assets/vegetation/generated/tronco_caido_62.glb",
+      "textureLimit": 1024,
+      "bytes": 50980,
+      "kb": 50,
+      "tris": 20000,
+      "materials": 1,
+      "bones": 0,
+      "clips": [],
+      "textures": [],
+      "compression": "draco",
+      "before": {
+        "bytes": 1279816,
+        "kb": 1250,
+        "tris": 68032,
+        "materials": 1,
+        "bones": 0,
+        "clips": []
+      }
+    }
+  ]
+}

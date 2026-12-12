@@ -1,0 +1,17 @@
+# dependências e artefatos de build
+node_modules/
+dist/
+*.log
+
+# ambiente / segredos
+.env
+.env.*
+!.env.example
+
+# ferramentas locais
+.chrome-perf/
+.vite/
+
+# sistema
+.DS_Store
+Thumbs.db

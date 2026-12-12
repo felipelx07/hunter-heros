@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HUNTER HERO'S — prévia de UI (dev)</title>
+  <style>
+    /* Fundo provisório só da prévia: no jogo quem desenha é o three. */
+    html, body { margin: 0; height: 100%; background: #0b0805; }
+    #preview-world {
+      position: fixed; inset: 0;
+      background:
+        radial-gradient(60% 45% at 52% 38%, rgba(224, 161, 60, 0.20), transparent 62%),
+        radial-gradient(90% 70% at 20% 80%, rgba(107, 58, 30, 0.55), transparent 70%),
+        radial-gradient(80% 60% at 85% 20%, rgba(60, 74, 52, 0.45), transparent 70%),
+        linear-gradient(180deg, #2c2418 0%, #191309 38%, #0d0a07 100%);
+      filter: saturate(0.9);
+    }
+    #preview-world::after {
+      content: "";
+      position: absolute; inset: 0;
+      background-image:
+        repeating-linear-gradient(115deg, rgba(0,0,0,0.16) 0 2px, transparent 2px 7px),
+        repeating-linear-gradient(15deg, rgba(255,255,255,0.03) 0 1px, transparent 1px 9px);
+      opacity: 0.5;
+    }
+    #viewport { display: none; } /* prévia: sem three; #preview-world faz o papel */
+  </style>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="preview-world"></div>
+  <div id="hud-root" aria-live="off"></div>
+  <div id="screen-root"></div>
+  <script type="module" src="./preview.js"></script>
+</body>
+</html>

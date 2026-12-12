@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HUNTER HERO'S — v2</title>
+  <link rel="stylesheet" href="/src/ui/style.css" />
+</head>
+<body>
+  <canvas id="viewport"></canvas>
+
+  <!-- HUD: cores, barras, feed. The UI module owns everything inside these roots. -->
+  <div id="hud-root" aria-live="off"></div>
+
+  <!-- Full screens: abertura, modos, selecao, placar, fim de partida. -->
+  <div id="screen-root"></div>
+
+  <div id="boot" class="boot">
+    <div class="boot__mark">HUNTER HERO'S</div>
+    <div class="boot__bar"><i id="boot-fill"></i></div>
+    <div class="boot__label" id="boot-label">carregando</div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
